@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プランターの土の量計算｜鉢の直径・深さから何リットル・何袋？｜ガーデニング入門ナビ</title>
+<meta name="description" content="鉢の直径と土を入れる深さ、個数を入れるだけで、必要な培養土のリットル数と袋数の目安を計算できる無料ツール。号数の目安つき。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://omni-labo.github.io/engei-navi/tsuchi-ryo-keisan.html">
+<meta property="og:title" content="プランターの土の量計算｜鉢の直径・深さから何リットル・何袋？｜ガーデニング入門ナビ">
+<meta property="og:description" content="鉢の直径と土を入れる深さ、個数を入れるだけで、必要な培養土のリットル数と袋数の目安を計算できる無料ツール。号数の目安つき。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/engei-navi/tsuchi-ryo-keisan.html">
+<meta property="og:site_name" content="ガーデニング入門ナビ">
+<meta name="twitter:card" content="summary">
+<style>
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.4rem;margin:1.5rem 0}
+.calc label{display:block;font-weight:700;margin:.9rem 0 .3rem}
+.calc input{width:100%;padding:.65rem .8rem;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.calc .hint{font-size:.85rem;color:var(--ink-soft);margin-top:.25rem}
+.calc-result{background:var(--paper-deep);border-radius:10px;padding:1.1rem;margin-top:1.3rem;line-height:2}
+.calc-result strong{font-size:1.25rem;color:var(--accent-deep)}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-head"><div class="site-head-in">
+<a href="index.html" class="logo">ガーデニング入門<span class="accent">ナビ</span><small>GARDENING NAVI</small></a>
+<nav class="site-nav"><a href="index.html#articles">記事一覧</a><a href="index.html#categories">カテゴリ</a><a href="privacy.html">運営者情報</a></nav>
+</div></header>
+<main class="wrap-narrow">
+<nav class="crumbs"><a href="index.html">トップ</a><span class="sep">›</span><span>計算ツール</span><span class="sep">›</span><span>プランターの土の量計算｜鉢の直径・深さから何リットル・何袋？</span></nav>
+<span class="kicker">計算ツール</span>
+<h1 class="article-title">プランターの土の量計算｜鉢の直径・深さから何リットル・何袋？</h1>
+<p class="lede">結論は、鉢を円柱とみなして体積を出すことです。直径・深さ・個数を入れると、土のリットル数と袋数の目安がその場で出ます。</p>
+<div class="byline"><span class="who">園芸ラボ編集部</span><span>公開：2026年12月17日</span></div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。計算はブラウザ内だけで行い、入力内容を送信・保存しません。</p>
+<div class="prose">
+
+<section><h2><span class="no">01</span>鉢の寸法を入れる</h2>
+<p>丸い鉢・プランターの内側の直径と、土を入れる深さ、個数を入れると、必要な土のリットル数と袋数の目安を計算します。深さは鉢の縁までではなく、水やりの余白（ウォータースペース）を残した土の表面までの深さで入れてください。</p>
+<div class="calc">
+<label for="d">鉢の内側の直径（cm）</label><input id="d" type="number" min="0" step="0.5" value="24">
+<p class="hint">号数の目安：1号＝約3cmです（8号なら約24cm）。</p>
+<label for="depth">土を入れる深さ（cm）</label><input id="depth" type="number" min="0" step="0.5" value="20">
+<label for="count">鉢の個数（個）</label><input id="count" type="number" min="1" step="1" value="3">
+<label for="bag">培養土1袋の容量（L）</label><input id="bag" type="number" min="0.1" step="0.5" value="14">
+<p class="hint">入力例：14L袋。買う袋の表示容量に合わせてください（25L袋などもあります）。</p>
+<div class="calc-result" id="result" aria-live="polite"></div>
+</div></section>
+<section><h2><span class="no">02</span>計算のしかたと注意</h2>
+<p>鉢を円柱とみなし、体積＝円周率×（直径÷2）²×深さで計算し、1,000cm³＝1Lに換算しています。実際の鉢は底に向かって細くなる形が多いため、この計算はやや多めに出ます。鉢底石を入れる場合は、その分だけ土は少なくて済みます。長方形プランターは、縦×横×土の深さ÷1,000でリットル数が出せます。</p>
+<p>出典：1号＝約3cmという号数の基準は、鉢メーカー各社のカタログで使われる一般的な換算です。結果は購入量の目安で、植え替えや足し土にも使えるため、袋数は切り上げて買うと安心です。</p>
+</section>
+<script>
+(function(){
+ var ids=['d','depth','count','bag'];
+ function num(id){return parseFloat(document.getElementById(id).value)||0;}
+ function calc(){
+  var r=num('d')/2;
+  var one=Math.PI*r*r*num('depth')/1000;
+  var total=one*Math.max(0,num('count'));
+  var bag=num('bag');
+  var bags=bag>0?Math.ceil(total/bag):0;
+  document.getElementById('result').innerHTML=
+   '1鉢あたりの土：<strong>約 '+one.toFixed(1)+' L</strong><br>'+
+   '合計の土：<strong>約 '+total.toFixed(1)+' L</strong><br>'+
+   bag+'L袋なら：<strong>'+bags+' 袋</strong>が目安です';
+ }
+ ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+ calc();
+})();
+</script>
+
+<p>培養土やプランターは、育てる植物に合わせて選ぶのが基本です。Amazonのガーデニング用品からも選べます（PR）。</p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5926963&p_id=170&pc_id=185&pl_id=4064" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>Amazonでガーデニング用品を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5926963&p_id=170&pc_id=185&pl_id=4064" width="1" height="1" style="border:none;" loading="lazy" alt=""></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://af.moshimo.com/af/c/click?a_id=5925533&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E5%9F%B9%E9%A4%8A%E5%9C%9F%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>楽天市場で培養土を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5925533&p_id=54&pc_id=54&pl_id=616" width="1" height="1" style="border:none;" loading="lazy" alt=""></p>
+<div class="memo"><p class="memo-label">あわせて読みたい</p><p><a href="tsuchi.html">土と肥料の基礎｜培養土の選び方と肥料の種類・与えるタイミング</a><br><a href="mizuyari.html">水やりとプランターの選び方</a></p></div>
+</div>
+</main>
+<footer class="site-foot"><div class="foot-in">
+<p class="foot-logo">ガーデニング入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav"><a href="index.html#articles">記事一覧</a><a href="index.html#categories">カテゴリ</a><a href="privacy.html">プライバシーポリシー・運営者情報</a><a href="policy.html">選定基準・編集ポリシー</a></nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note">© 園芸ラボ編集部</p>
+</div></footer>
+<script>
+(function(){var bar=document.getElementById('progress');function onScroll(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();
+</script>
+</body>
+</html>
